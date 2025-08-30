@@ -366,4 +366,43 @@
 
 (zoom watch) Open the book while the pocketwatch is open to flip directly to the relevant page.
 </blockquote>
+
+<blockquote>
+<details open> <summary>Glossary</summary>
+&ensp;
+
+(glossary) GLOSSARY
+
+(captain) Captain | Head officer in command of the ship. Responsible for directing the other officers and ensuring the success and safety of the ship's voyage.
+
+(mate) Mate | Officer or tradesman that supports and assists their superior. General mates help to run the ship and serve at the Captain's request. Tradesmen mates serve their supervisor.
+
+(bosun) Bosun | [Alt. Boatswain, Bos'n] Foreman in charge of general crew operations and the equipment required to sail the ship.
+
+(gunner) Gunner | Military officer in charge of weapons and military procedures on the ship.
+
+(purser) Purser | Administrative official. Accounts for all cargo value and trade transactions. Manages a small items store for crew.
+
+(surgeon) Surgeon | The ship's doctor, in charge of crew health. Capable of general care and medical procedures as required.
+
+(carpenter) Carpenter | Tradesman responsible for maintaining the integrity of the ship's wooden structures.
+
+(helsman) Helmsman | Rated seaman in control of the ship's wheel and general moment-to-moment navigation.
+
+(steward) Steward | Servant to an officer or higher-rated crew member, performing general duties for the comfort of their employer.
+
+(midshipman) Midshipman | Officer-in-training. Assists various officers and tradesmen in order to learn ship operations. Usually of privileged status.
+
+(topman) Topman | Higher-rated seaman specializing in work above the deck, in the sails and rigging.
+
+(seaman) Seaman | Low-level crew member responsible for general manual labor on and below deck.
+
+(rigging) Rigging | The network of ropes and chains supporting the masts and used for working the sails.
+
+(main deck) Main Deck | The top deck of the ship, exposed to the weather.
+
+(gun deck) Gun Deck | The deck carrying the ship's guns and lined with portals for their firing.
+
+(orlop deck) Orlop Deck | Mid deck, above the lowest deck. Containing storage, cabins, animal pens, and the ship's steering tiller.
+</blockquote>
 </details>
