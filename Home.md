@@ -18,7 +18,7 @@ This wiki shows all the changes to the game for the corresponding patch version.
 
 * [游戏UI (UI)](https://github.com/Yide-Zhang/obradinn_chinese_pack/wiki/%E6%B8%B8%E6%88%8FUI-(UI))
 
-* 上船前对话 (Dialogs before onboard)
+* [上船前对话 (Dialogs before onboard)](https://github.com/Yide-Zhang/obradinn_chinese_pack/wiki/%E4%B8%8A%E8%88%B9%E5%89%8D%E5%AF%B9%E8%AF%9D-(Dialogs-before-onboard))
 
 * I. 货物松脱 (Loose Cargo)
 
