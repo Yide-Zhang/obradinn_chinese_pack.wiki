@@ -42,4 +42,4 @@ This wiki shows all the changes to the game for the corresponding patch version.
 
 * [下船对话 (Dialogs after the ship)](https://github.com/Yide-Zhang/obradinn_chinese_pack/wiki/%E4%B8%8B%E8%88%B9%E5%AF%B9%E8%AF%9D-(Dialogs-after-the-ship))
 
-* 信件 (Letters)
+* [调查员家中 (Inspector's home)](https://github.com/Yide-Zhang/obradinn_chinese_pack/wiki/%E8%B0%83%E6%9F%A5%E5%91%98%E5%AE%B6%E4%B8%AD-(Inspector's-home))
