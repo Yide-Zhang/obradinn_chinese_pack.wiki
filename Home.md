@@ -30,7 +30,7 @@ This wiki shows all the changes to the game for the corresponding patch version.
 
 * [V. 邪恶俘虏 (Unholy Captives)](https://github.com/Yide-Zhang/obradinn_chinese_pack/wiki/V.-%E9%82%AA%E6%81%B6%E4%BF%98%E8%99%8F-(Unholy-Captives))
 
-* VI. 海上士兵 (Soldiers of the Sea)
+* [VI. 海上士兵 (Soldiers of the Sea)](https://github.com/Yide-Zhang/obradinn_chinese_pack/wiki/VI.-%E6%B5%B7%E4%B8%8A%E5%A3%AB%E5%85%B5-(Soldiers-of-the-Sea))
 
 * VII. 劫数 (The Doom)
 
