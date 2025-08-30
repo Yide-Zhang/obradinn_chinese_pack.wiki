@@ -2,7 +2,6 @@
     &ensp;
 
 <blockquote>
-
 &ensp;
 
 (title)
