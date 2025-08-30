@@ -21,7 +21,7 @@
 </blockquote>
 
 <blockquote>
-<details open> <summary>Part 3</summary>
+<details open> <summary>Part 2</summary>
 &ensp;
 
 &ensp;- Hoise away!
