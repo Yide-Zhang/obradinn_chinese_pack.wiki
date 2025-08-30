@@ -1,4 +1,6 @@
-## Welcome to the obradinn_chinese_pack wiki!
+## 欢迎来到奥伯拉丁中文补丁wiki！
+
+### Welcome to the obradinn_chinese_pack wiki!
 
 注意: 此维基正在施工中，尚不完善。
 
