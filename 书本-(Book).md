@@ -260,5 +260,110 @@
 (passenger cargo) Passenger cargo
 
 (bosun's store) Bosun's Store
+
+(manifest name) Name
+
+(manifest job) Quality
+
+(manifest origin) Origin
+
+(manifest fate) Fate
+</blockquote>
+
+<blockquote>
+<details open> <summary>Guidance</summary>
+&ensp;
+
+(no clues 0) You don't have sufficient information to determine this person's identity.
+
+(no clues 1) Who is this? You cannot deduce with confidence yet.
+
+(no clues cancel) Await Further Clues
+
+(no clues continue) Try anyways
+
+(no clues explain) Please explain
+
+(face blur intro 0) This person's face appears blurred throughout the book.
+
+(face blur intro 1) This blurring indicates that you don't yet have sufficient information to determine their identity.
+
+(face blur fate) Their fate may be known and can be entered now.
+
+(face blur name) Trying to name them while their face is blurred would be unproductive.
+
+(face blur outro 0) Carry on and pay attention.
+
+(face blur outro 1) Faces will become unblurred when the information necessary to identify them has been revealed in some way.
+
+(face clear intro 0) This person's face is no longer blurred, which means that they can now be identified.
+
+(face clear intro 1) Use the book and the pocketwatch to gather enough information to deduce their identity.
+
+(memories) Memories where this person appears can be navigated from here.
+
+(bookmark navigation) Bookmark all memories where they appear for quicker navigation.
+
+(bookmark navigation 2) Use the buttons at the top of the page to edit bookmarks and navigate between them.
+
+(dialog) Review conversations on each page and note any names that are mentioned.
+
+(map) Refer to the ship map and pay attention to the labels of rooms where people or objects are found.
+
+(sketch) Deduce origins, roles, and relationships from depictions in the artist's sketch.
+
+(manifest) Use the manifest to see all crew and passenger information in one place.
+
+(origins) Origins can give clues to a person's appearance or accent.
+
+(jobs) Roles can give clues about where people are found on the ship, and their relationships with others.
+
+(nums) Each person's manifest number is unique and may be useful in identifying them.
+
+(pocketwatch) Revisit memories on the ship using the pocketwatch to study relationships, appearances, and activities.
+
+(book) Use the book maps, crew manifest, and artist sketches (pages *number*) along with the individual conversation logs to find clues about names, relationships, appearances, and roles.
+
+(elimination) Some identities may only be revealed through a process of elimination.
+
+(fates may) This may or may not be correct.
+
+(fates 0) Fates are validated in sets of three.
+
+(fates 1) Correctly identify at least three people and their fates to have the information typeset into the book.
+
+(face clear outro 0) There were 60 people on the ship when it left England.
+
+(face clear outro 1) Determining everyone's identity and fate will not be easy.
+
+(face clear outro 2) Decisive information is rare.
+
+(face clear outro 3) You will have to make assumptions using partial information.
+
+(face clear goodluck) Good luck.
+
+(difficulty 0) This is a deduction rating.
+
+(difficulty 1) A higher rating means that it will be more difficult to deduce this person's identity.
+
+(difficulty 2) Focus on the easily-deduced identities first and leave the more difficult ones for later.
+
+(title heading) GUIDANCE
+
+(title deducing) Identifying People
+
+(title using book) Using the Book, Generally
+
+(title difficulty) Deduction Ratings
+
+(title fates check) Fate Validation
+
+(title bookmarks) Bookmarks
+
+(zoom) Hold zoom to examine faces.
+
+(zoom book) Open the book while examining a face to flip directly to the sketch.
+
+(zoom watch) Open the book while the pocketwatch is open to flip directly to the relevant page.
 </blockquote>
 </details>
