@@ -19,3 +19,5 @@
 ## [VI. 海上士兵 (Soldiers of the Sea)](https://github.com/Yide-Zhang/obradinn_chinese_pack/wiki/VI.-%E6%B5%B7%E4%B8%8A%E5%A3%AB%E5%85%B5-(Soldiers-of-the-Sea))
 
 ## [VII. 劫数 (The Doom)](https://github.com/Yide-Zhang/obradinn_chinese_pack/wiki/VII.-%E5%8A%AB%E6%95%B0-(The-Doom))
+
+## [VIII. 交易 (Bargain)](https://github.com/Yide-Zhang/obradinn_chinese_pack/wiki/VIII.-%E4%BA%A4%E6%98%93-(Bargain))
