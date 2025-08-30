@@ -1,7 +1,9 @@
 <details> <summary>英文原版 (English Version)</summary>
     &ensp;
 
-* **Part 1**
+<blockquote>
+<details open> <summary>Part 1</summary>
+&ensp;
 
 &ensp;- Эй, мухлевать то завязывай! | Stop your cheating!
 
@@ -12,8 +14,11 @@
 &ensp;- सय्यद, उठो। | Syed, get up!
 
 &ensp;- कुछ पी लो | Drink something!
+</blockquote>
 
-* **Part 2**
+<blockquote>
+<details open> <summary>Part 2</summary>
+&ensp;
 
 &ensp;- Well?
 
@@ -42,10 +47,13 @@
 &ensp;- I gave him some laudanum.
 
 &ensp;- We'll see.
+</blockquote>
 
-* **Part 3**
+<blockquote>
+<details open> <summary>Part 3</summary>
+&ensp;
 
-&ensp;- Take him to the carpenter’s.
+&ensp;- Take him to the carpenter's.
 
 &ensp;- Get him wrapped and see to the last rites.
 
@@ -68,4 +76,5 @@
 &ensp;- Never been on a farm, Charlie?
 
 &ensp;- Mind your shoes now.
+</blockquote>
 </details>
