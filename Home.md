@@ -38,7 +38,7 @@ This wiki shows all the changes to the game for the corresponding patch version.
 
 * [IX. 逃亡 (The Escape)](https://github.com/Yide-Zhang/obradinn_chinese_pack/wiki/IX.-%E9%80%83%E4%BA%A1-(The-Escape))
 
-* X. 结局 (The End)
+* [X. 结局 (The End)](https://github.com/Yide-Zhang/obradinn_chinese_pack/wiki/X.-%E7%BB%93%E5%B1%80-(The-End))
 
 * 下船对话 (Dialogs after the ship)
 
