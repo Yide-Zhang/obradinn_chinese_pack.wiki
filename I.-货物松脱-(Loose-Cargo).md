@@ -5,7 +5,7 @@
 
 &ensp;- Make way, coming through.
 
-&ensp;- Oplop stern, 'neath the tiller.
+&ensp;- Orlop stern, 'neath the tiller.
 
 &ensp;- Lower away!
 
