@@ -166,6 +166,11 @@
 (beast) Beast | a terrible beast
 
 (enemy) Enemy | a foreign enemy
+</blockquote>
+
+<blockquote>
+<details open> <summary>Non-crew fates</summary>
+&ensp;
 
 (noncrew chap1 part2) An unidentified stowaway, expecting free passage and eventual freedom, was instead crushed inside a falling barrel.
 
