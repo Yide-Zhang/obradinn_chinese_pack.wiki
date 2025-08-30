@@ -36,7 +36,7 @@ This wiki shows all the changes to the game for the corresponding patch version.
 
 * [VIII. 交易 (Bargain)](https://github.com/Yide-Zhang/obradinn_chinese_pack/wiki/VIII.-%E4%BA%A4%E6%98%93-(Bargain))
 
-* IX. 逃亡 (The Escape)
+* [IX. 逃亡 (The Escape)](https://github.com/Yide-Zhang/obradinn_chinese_pack/wiki/IX.-%E9%80%83%E4%BA%A1-(The-Escape))
 
 * X. 结局 (The End)
 
