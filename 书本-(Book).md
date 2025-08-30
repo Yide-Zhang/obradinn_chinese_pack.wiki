@@ -50,7 +50,7 @@
 </blockquote>
 
 <blockquote>
-<details open> <summary>main text of the book</summary>
+<details open> <summary>Toc, head, legends and captions</summary>
 &ensp;
 
 (toc contents) CONTENTS
@@ -123,5 +123,46 @@
 (disappeared text in chap 7) Seven wayward souls disappeared during the events of this chapter. Their fates are catalogued here.
 
 (disappeared text in chap 9) Four wayward souls disappeared during the events of this chapter. Their fates are catalogued here.
+</blockquote>
+
+<blockquote>
+<details open> <summary>Locations</summary>
+&ensp;
+
+(captain outside) OUTSIDE THE CAPTAIN'S QUARTERS
+
+(captain inside) INSIDE THE CAPTAIN'S QUARTERS
+
+(mate 1 window) OUTSIDE THE FIRST MATE'S WINDOW
+
+(main deck) ON THE MAIN DECK
+
+(gun deck) ON THE GUN DECK
+
+(aft gun deck) ON THE AFT GUN DECK
+
+(gun deck bow) ON THE BOW
+
+(midshipmen room) IN THE MIDSHIPMEN CABIN
+
+(officer mess) IN THE OFFICER'S MESS
+
+(poop deck) ON THE STERN DECK
+
+(orlop deck) ON THE ORLOP DECK
+
+(surgeon room) IN THE SURGEON'S ROOM
+
+(orlop deck walk) IN THE PORT WALK
+
+(cargo deck) ON THE CARGO DECK
+
+(rigging) IN THE RIGGING
+
+(lazarette) IN THE LAZARETTE
+
+(open sea) ON THE OPEN SEA
+
+(sea port) OFF THE PORT SIDE
 </blockquote>
 </details>
