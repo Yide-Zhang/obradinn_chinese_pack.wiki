@@ -13,3 +13,5 @@
 ## [III. 凶案 (Murder)](https://github.com/Yide-Zhang/obradinn_chinese_pack/wiki/III.-%E5%87%B6%E6%A1%88-(Murder))
 
 ## [IV. 召唤 (The Calling)](https://github.com/Yide-Zhang/obradinn_chinese_pack/wiki/IV.-%E5%8F%AC%E5%94%A4-(The-Calling))
+
+## [V. 邪恶俘虏 (Unholy Captives)](https://github.com/Yide-Zhang/obradinn_chinese_pack/wiki/V.-%E9%82%AA%E6%81%B6%E4%BF%98%E8%99%8F-(Unholy-Captives))
