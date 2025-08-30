@@ -9,3 +9,5 @@
 ## [I. 货物松脱 (Loose Cargo)](https://github.com/Yide-Zhang/obradinn_chinese_pack/wiki/I.-%E8%B4%A7%E7%89%A9%E6%9D%BE%E8%84%B1-(Loose-Cargo))
 
 ## [II. 苦寒 (A Bitter Cold)](https://github.com/Yide-Zhang/obradinn_chinese_pack/wiki/II.-%E8%8B%A6%E5%AF%92-(A-Bitter-Cold))
+
+## [III. 凶案 (Murder)](https://github.com/Yide-Zhang/obradinn_chinese_pack/wiki/III.-%E5%87%B6%E6%A1%88-(Murder))
