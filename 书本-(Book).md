@@ -387,7 +387,7 @@
 
 (carpenter) Carpenter | Tradesman responsible for maintaining the integrity of the ship's wooden structures.
 
-(helsman) Helmsman | Rated seaman in control of the ship's wheel and general moment-to-moment navigation.
+(helmsman) Helmsman | Rated seaman in control of the ship's wheel and general moment-to-moment navigation.
 
 (steward) Steward | Servant to an officer or higher-rated crew member, performing general duties for the comfort of their employer.
 
