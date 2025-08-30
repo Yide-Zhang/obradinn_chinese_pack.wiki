@@ -1,7 +1,9 @@
 <details> <summary>英文原版 (English Version)</summary>
 &ensp;
 
-* **Part 1**
+<blockquote>
+<details open> <summary>Part 1</summary>
+&ensp;
 
 &ensp;- Hello?
 
@@ -26,8 +28,12 @@
 &ensp;- Watch your step.
 
 &ensp;- Here, let me help you.
+</blockquote>
 
-* **Part 2**
+
+<blockquote>
+<details open> <summary>Part 2</summary>
+&ensp;
 
 &ensp;- Hok Seng Lau...
 
@@ -58,8 +64,11 @@
 &ensp;- Aim.
 
 &ensp;- Fire!
+</blockquote>
 
-* **Part 3**
+<blockquote>
+<details open> <summary>Part 3</summary>
+&ensp;
 
 &ensp;- On your toes, boys.
 
@@ -78,4 +87,5 @@
 &ensp;- The whole crew will be on us!
 
 &ensp;- Give it up!
+</blockquote>
 </details>
