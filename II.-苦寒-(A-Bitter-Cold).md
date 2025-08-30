@@ -27,9 +27,9 @@
 
 &ensp;- Will it spread?
 
-&ensp;- If so, we’d all have it.
+&ensp;- If so, we'd all have it.
 
-&ensp;- They must’ve picked it up at the lascar house.
+&ensp;- They must've picked it up at the lascar house.
 
 &ensp;- I checked all hands just now,
 
@@ -41,7 +41,7 @@
 
 &ensp;- I gave him some laudanum.
 
-&ensp;- We’ll see.
+&ensp;- We'll see.
 
 * **Part 3**
 
@@ -53,9 +53,9 @@
 
 &ensp;- One swing.
 
-&ensp;- Get through the skull and stun ‘er brain.
+&ensp;- Get through the skull and stun 'er brain.
 
-&ensp;- I’ll cut ‘er throat when you’ve done it.
+&ensp;- I'll cut 'er throat when you've done it.
 
 &ensp;- Here?
 
