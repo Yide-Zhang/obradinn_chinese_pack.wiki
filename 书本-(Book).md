@@ -198,4 +198,67 @@
 
 (go deck) Show Memories on Deck Map
 </blockquote>
+
+<blockquote>
+<details open> <summary>manifest, sketch and deck</summary>
+&ensp;
+
+(choose face) Who is *name*?
+
+(sketch dance) Under Way
+
+(sketch formosans) Formosan Royalty
+
+(sketch justice) Justice at Sea
+
+(main deck) MAIN DECK
+
+(gun deck) GUN DECK
+
+(orlop deck) ORLOP DECK
+
+(cargo deck) CARGO HOLD
+
+(captains's quarters) CAPTAIN'S QUARTERS
+
+(mate 1) First Mate
+
+(mate 3) Third Mate
+
+(stewards) Stewards
+
+(midshipmen) Midshipmen
+
+(mate 2) Second Mate
+
+(mate 4) Fourth Mate
+
+(bosun) Bosun
+
+(bosun mate) Bosunmate
+
+(surgery) Surgery
+
+(crew) Crew
+
+(starboradwalk) Starboard Walk
+
+(carpenter's shop) Carpenter's shop
+
+(purser office) Pursers Office
+
+(passengers) Passengers
+
+(portwalk) Port Walk
+
+(gunner store) Gunner's Store
+
+(captain's cargo) Captain's Cargo
+
+(lazaretter) Lazarette
+
+(passenger cargo) Passenger cargo
+
+(bosun's store) Bosun's Store
+</blockquote>
 </details>
