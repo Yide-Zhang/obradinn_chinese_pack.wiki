@@ -1,7 +1,9 @@
 <details><summary>英文原版 (English Version)</summary>
     &ensp;
 
-* **Part 1**
+<blockquote>
+<details open> <summary>Part 1</summary>
+&ensp;
 
 &ensp;- Make way, coming through.
 
@@ -16,11 +18,14 @@
 &ensp;- No!
 
 &ensp;- Down below!
+</blockquote>
 
-* **Part 2**
+<blockquote>
+<details open> <summary>Part 3</summary>
+&ensp;
 
 &ensp;- Hoise away!
 
 &ensp;- Lower away!
-
+</blockquote>
 </details>
