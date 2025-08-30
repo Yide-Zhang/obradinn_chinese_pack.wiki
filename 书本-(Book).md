@@ -48,4 +48,80 @@
 
 (book congrats) This tale belongs to you now. Please finish it. -H.E.
 </blockquote>
+
+<blockquote>
+<details open> <summary>main text of the book</summary>
+&ensp;
+
+(toc contents) CONTENTS
+
+(toc chapters) CHAPTERS
+
+(toc chart) The Journey
+
+(toc deck) The Ship
+
+(toc crew) The Crew
+
+(toc sketch) Life at Sea (Sketch)
+
+(toc glossary) Glossary
+
+(toc last) Back Cover
+
+(chapter conclusion) CONCLUSION
+
+(head chart) THE JOURNEY
+
+(head deck) THE SHIP
+
+(head crew) THE CREW
+
+(head sketch) LIFE AT SEA
+
+(legend open/close) OPEN/CLOSE BOOK
+
+(legend toc) TABLE OF CONTENTS
+
+(chart caption) Atlantic leg of the Far East route
+
+(deck caption) Deck plans for the Obra Dinn
+
+(manifest caption) Complete crew and passenger manifest
+
+(sketch caption) Sketches of life aboard the Obra Dinn
+</blockquote>
+
+<blockquote>
+<details open> <summary>Printed main text</summary>
+&ensp;
+
+(corpse caption) Location of the corpse
+
+(corpses caption) Location of the corpses
+
+(corpse moved caption) The corpse was moved post-mortem
+
+(corpse gone caption) Accessible only through another corpse
+
+(0 others) No-one else was present
+
+(1 others) One other person was present
+
+(many others) *number* others ware present
+
+(hint arrows) * ARROWS INDICATE THE FLOW OF TIME
+
+(don't leave) Skim through the entire book first.
+
+(disappeared title) DISAPPEARANCES
+
+(disappeared title 2) DISAPPEARANCES (CONT'D)
+
+(disappeared text in chap 4) Two wayward souls disappeared during the events of this chapter. Their fates are catalogued here.
+
+(disappeared text in chap 7) Seven wayward souls disappeared during the events of this chapter. Their fates are catalogued here.
+
+(disappeared text in chap 9) Four wayward souls disappeared during the events of this chapter. Their fates are catalogued here.
+</blockquote>
 </details>
