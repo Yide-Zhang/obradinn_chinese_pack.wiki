@@ -14,7 +14,7 @@ This wiki shows all the changes to the game for the corresponding patch version.
 
 **This wiki contains spoilers of the game! Please continue reading with care.**
 
-* 总览 (Overview)
+* [总览 (Overview)](https://github.com/Yide-Zhang/obradinn_chinese_pack/wiki/%E6%80%BB%E8%A7%88-(Overview))
 
 * 游戏UI (UI)
 
