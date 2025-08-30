@@ -40,6 +40,6 @@ This wiki shows all the changes to the game for the corresponding patch version.
 
 * [X. 结局 (The End)](https://github.com/Yide-Zhang/obradinn_chinese_pack/wiki/X.-%E7%BB%93%E5%B1%80-(The-End))
 
-* 下船对话 (Dialogs after the ship)
+* [下船对话 (Dialogs after the ship)](https://github.com/Yide-Zhang/obradinn_chinese_pack/wiki/%E4%B8%8B%E8%88%B9%E5%AF%B9%E8%AF%9D-(Dialogs-after-the-ship))
 
 * 信件 (Letters)
