@@ -11,3 +11,5 @@
 ## [II. 苦寒 (A Bitter Cold)](https://github.com/Yide-Zhang/obradinn_chinese_pack/wiki/II.-%E8%8B%A6%E5%AF%92-(A-Bitter-Cold))
 
 ## [III. 凶案 (Murder)](https://github.com/Yide-Zhang/obradinn_chinese_pack/wiki/III.-%E5%87%B6%E6%A1%88-(Murder))
+
+## [IV. 召唤 (The Calling)](https://github.com/Yide-Zhang/obradinn_chinese_pack/wiki/IV.-%E5%8F%AC%E5%94%A4-(The-Calling))
