@@ -166,5 +166,17 @@
 (beast) Beast | a terrible beast
 
 (enemy) Enemy | a foreign enemy
+
+(noncrew chap1 part2) An unidentified stowaway, expecting free passage and eventual freedom, was instead crushed inside a falling barrel.
+
+(noncrew chap2 part3) A large cow was slaughtered for its meat.
+
+(noncrew chap6 part8) A hideous monster perished simultaneously with a brave but unfortunate soul.
+
+(noncrew chap8 part2) An unholy creature's defiant shrieks were greeted with a fatal bullet.
+
+(noncrew chap8 part3) A captured beast fought against its jailer and was speared for the trouble.
+
+(noncrew chap8 part5) A friendly but not entirely pleasant monkey companion was sacrificed in the pursuit of knowledge.
 </blockquote>
 </details>
