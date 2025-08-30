@@ -165,4 +165,37 @@
 
 (sea port) OFF THE PORT SIDE
 </blockquote>
+
+<blockquote>
+<details open> <summary>Bookmarks</summary>
+&ensp;
+
+(0 memories) No Memories
+
+(1 memories) 1 Memory
+
+(many memories) *number* Memories
+
+(bookmark 1) This Soul Appears In One Memory
+
+(bookmark many) This Soul Appeats In *number* Memories
+
+(first memory) First Memory
+
+(mark) Bookmark Memories
+
+(clear) Remove All Bookmarks
+
+(bookmarked 1) Bookmarked One Memory
+
+(bookmarked many) Bookmarked *number* Memories
+
+(bookmark death) Perished in "*chapter* *part*"
+
+(bookmark disappear) Disappeared in "*chapter* *part*"
+
+(go sketch) Depicted in "*caption* sketch"
+
+(go deck) Show Memories on Deck Map
+</blockquote>
 </details>
