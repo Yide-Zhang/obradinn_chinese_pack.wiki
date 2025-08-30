@@ -34,7 +34,7 @@ This wiki shows all the changes to the game for the corresponding patch version.
 
 * [VII. 劫数 (The Doom)](https://github.com/Yide-Zhang/obradinn_chinese_pack/wiki/VII.-%E5%8A%AB%E6%95%B0-(The-Doom))
 
-* VIII. 交易 (Bargain)
+* [VIII. 交易 (Bargain)](https://github.com/Yide-Zhang/obradinn_chinese_pack/wiki/VIII.-%E4%BA%A4%E6%98%93-(Bargain))
 
 * IX. 逃亡 (The Escape)
 
