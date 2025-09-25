@@ -24,7 +24,7 @@ This wiki shows all the changes to the game for the corresponding patch version.
 
 * [I. 货物松脱 (Loose Cargo)](https://github.com/Yide-Zhang/obradinn_chinese_pack/wiki/I.-%E8%B4%A7%E7%89%A9%E6%9D%BE%E8%84%B1-(Loose-Cargo))
 
-* [II. 苦寒 (A Bitter Cold)](https://github.com/Yide-Zhang/obradinn_chinese_pack/wiki/II.-%E8%8B%A6%E5%AF%92-(A-Bitter-Cold))
+* [II. 风寒 (A Bitter Cold)](https://github.com/Yide-Zhang/obradinn_chinese_pack/wiki/II.-%E8%8B%A6%E5%AF%92-(A-Bitter-Cold))
 
 * [III. 凶案 (Murder)](https://github.com/Yide-Zhang/obradinn_chinese_pack/wiki/III.-%E5%87%B6%E6%A1%88-(Murder))
 
@@ -34,7 +34,7 @@ This wiki shows all the changes to the game for the corresponding patch version.
 
 * [VI. 海上士兵 (Soldiers of the Sea)](https://github.com/Yide-Zhang/obradinn_chinese_pack/wiki/VI.-%E6%B5%B7%E4%B8%8A%E5%A3%AB%E5%85%B5-(Soldiers-of-the-Sea))
 
-* [VII. 劫数 (The Doom)](https://github.com/Yide-Zhang/obradinn_chinese_pack/wiki/VII.-%E5%8A%AB%E6%95%B0-(The-Doom))
+* [VII. 毁灭 (The Doom)](https://github.com/Yide-Zhang/obradinn_chinese_pack/wiki/VII.-%E5%8A%AB%E6%95%B0-(The-Doom))
 
 * [VIII. 交易 (Bargain)](https://github.com/Yide-Zhang/obradinn_chinese_pack/wiki/VIII.-%E4%BA%A4%E6%98%93-(Bargain))
 
